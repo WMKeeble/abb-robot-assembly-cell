@@ -427,3 +427,51 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.suo
+*.user
+*.userosscache
+
+# --- Logs ---
+*.log
+
+# --- Temporary files ---
+*.tmp
+*.bak
+*.cache
+
+# --- Python (for ROS work, optional reuse) ---
+__pycache__/
+*.pyc
+
+# --- Node (if any tooling appears later) ---
+node_modules/
+
+# --- CAD temp / autosave (safe to ignore) ---
+*.autosave
+*.bak*
+
+# --- Large generated files (be selective) ---
+# Add specific ones later if needed
+
+# --- RobotStudio (be careful here) ---
+# DO NOT blindly ignore everything
+# Add specific temp/export files only if they appear
+
+# --- Media exports (optional strategy) ---
+# If videos get large, consider excluding:
+# *.mp4
+# *.mov
+
+# --- Archives ---
+*.zip
+*.rar
+*.7z
