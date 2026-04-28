@@ -1,0 +1,1 @@
+# abb-robot-assembly-cell
