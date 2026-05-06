@@ -11,3 +11,7 @@
 
 - sourced CAD files for the MHKL2-16D gripper
 
+## 2026-05-06
+
+- modelled the block and pin in Creo
+- created basic manufacturing drawings
